@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0112-path-sum) |
 | [0463-island-perimeter](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0463-island-perimeter) |
 | [0623-add-one-row-to-tree](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0623-add-one-row-to-tree) |
+| [0847-shortest-path-visiting-all-nodes](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0847-shortest-path-visiting-all-nodes) |
 ## Binary Tree
 |  |
 | ------- |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0063-unique-paths-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0847-shortest-path-visiting-all-nodes](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0847-shortest-path-visiting-all-nodes) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -124,4 +126,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0036-valid-sudoku) |
 | [0063-unique-paths-ii](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0063-unique-paths-ii) |
 | [0463-island-perimeter](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0463-island-perimeter) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0847-shortest-path-visiting-all-nodes](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0847-shortest-path-visiting-all-nodes) |
+## Graph Theory
+|  |
+| ------- |
+| [0847-shortest-path-visiting-all-nodes](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0847-shortest-path-visiting-all-nodes) |
+## Bitmask
+|  |
+| ------- |
+| [0847-shortest-path-visiting-all-nodes](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0847-shortest-path-visiting-all-nodes) |
 <!---LeetCode Topics End-->
