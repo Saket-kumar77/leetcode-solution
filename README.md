@@ -14,12 +14,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0112-path-sum) |
 | [0463-island-perimeter](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0463-island-perimeter) |
 | [0623-add-one-row-to-tree](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0623-add-one-row-to-tree) |
+| [0743-network-delay-time](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0743-network-delay-time) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0112-path-sum) |
 | [0463-island-perimeter](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0463-island-perimeter) |
 | [0623-add-one-row-to-tree](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0623-add-one-row-to-tree) |
+| [0743-network-delay-time](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0743-network-delay-time) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0847-shortest-path-visiting-all-nodes) |
 ## Binary Tree
 |  |
@@ -135,9 +137,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0743-network-delay-time) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0847-shortest-path-visiting-all-nodes) |
 ## Bitmask
 |  |
 | ------- |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0847-shortest-path-visiting-all-nodes) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0743-network-delay-time) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Saket-kumar77/leetcode-solution/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
